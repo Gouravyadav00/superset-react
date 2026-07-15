@@ -1,0 +1,3 @@
+# Superset itself — only needed if you don't already have Superset installed.
+# The embed backend has its own requirements.txt in embed/backend/.
+apache-superset==6.1.0

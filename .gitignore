@@ -1,0 +1,10 @@
+# Secrets — never commit these
+superset_config.py
+.env
+
+# Local environments
+supersetenv/
+venv/
+__pycache__/
+node_modules/
+dist/

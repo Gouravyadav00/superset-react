@@ -1,0 +1,6 @@
+/* Minimal global styles; layout lives in App.css */
+:root {
+  font-family: system-ui, "Segoe UI", Roboto, sans-serif;
+  color: #1c1c1c;
+  background: #fff;
+}
